@@ -1,8 +1,6 @@
 # EPC Portfolio Sentinel
 ### An Interactive Power BI Solution for EPC Portfolio Financial Exposure, Risk Prioritization & Weighted Cash-Flow Analysis
 
-**Language:** English | [فارسی](README_FA.md)
-
 [![Power BI](https://img.shields.io/badge/Power%20BI-Portfolio%20Analytics-F2C811?logo=powerbi&logoColor=black)](#technical-stack)
 [![DAX](https://img.shields.io/badge/DAX-Financial%20Measures-4472C4)](#financial-methodology)
 [![Data](https://img.shields.io/badge/Data-Synthetic%20%26%20Illustrative-168B75)](#data-transparency--limitations)
