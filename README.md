@@ -240,27 +240,18 @@ The repository includes the Power BI report, five report-state captures, the Pow
 - [PowerPoint Case Study](EPC_Portfolio_Sentinel_Case_Study.pptx)
 - [PDF Case Study](EPC_Portfolio_Sentinel_Case_Study.pdf)
 
-**Technical documentation — English**
+**Technical documentation**
 - [Project Methodology](Documentation/PROJECT_METHODOLOGY.md)
 - [Data Model & Metrics](Documentation/DATA_MODEL_AND_METRICS.md)
 - [Release Notes v1.0.0](Documentation/RELEASE_NOTES_v1.0.0.md)
 - [Repository Setup Guide](Documentation/REPOSITORY_SETUP_GUIDE.md)
 - [Image Alt Text](Documentation/IMAGE_ALT_TEXT_EN.md)
 
-**مستندات فارسی**
-- [روش‌شناسی پروژه](Documentation/PROJECT_METHODOLOGY_FA.md)
-- [مدل داده و تعاریف شاخص‌ها](Documentation/DATA_MODEL_AND_METRICS_FA.md)
-- [یادداشت انتشار نسخه 1.0.0](Documentation/RELEASE_NOTES_v1.0.0_FA.md)
-- [راهنمای ساخت و تنظیم مخزن](Documentation/REPOSITORY_SETUP_GUIDE_FA.md)
-- [متن جایگزین تصاویر](Documentation/IMAGE_ALT_TEXT_FA.md)
-
 **GitHub & publication materials**
 - [Repository About & Topics](Documentation/GITHUB_ABOUT_AND_TOPICS.md)
-- [GitHub Release Description — English](Documentation/GITHUB_RELEASE_DESCRIPTION_EN.md)
-- [GitHub Release Description — فارسی](Documentation/GITHUB_RELEASE_DESCRIPTION_FA.md)
+- [GitHub Release Description](Documentation/GITHUB_RELEASE_DESCRIPTION_EN.md)
 - [GitHub Release Description — bilingual](Documentation/GITHUB_RELEASE_DESCRIPTION_BILINGUAL.md)
-- [LinkedIn Post — English](Documentation/LINKEDIN_POST_EN.md)
-- [متن پست LinkedIn — فارسی](Documentation/LINKEDIN_POST_FA.md)
+- [LinkedIn Post](Documentation/LINKEDIN_POST_EN.md)
 
 The five screenshots are direct captures of the report states, not conceptual mockups.
 
